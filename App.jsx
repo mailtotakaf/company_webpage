@@ -111,14 +111,14 @@ function App() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
               伝統産業に革新を。<br />
-              <span style={{ color: 'var(--brand-orange)' }}>共に創る未来の価値。</span>
+              <span style={{ color: 'var(--brand-orange)' }}>未来の価値を共に創る</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
-              AI・画像処理・IoTで実現する持続可能な成長
+              問題とは、「あるべき姿」と「現状」とのギャップである。
             </p>
             <p className="text-lg mb-12 text-gray-300 max-w-3xl">
               私たちは「共に創る」姿勢を大切にしています。現場の声に耳を傾け、一緒に考え、未来の価値を形にしていきます。
-              AI・画像処理・IoTで得られるリアルタイムな情報を活かし、データに基づいた分析と現場の視点を組み合わせることにより、
+              AI・画像処理・IoTにより得られるリアルタイムな情報を活かし、データに基づいた分析と現場の視点を組み合わせることにより、
               無駄を省き、効率を高め、持続可能な仕組みを築き、課題解決に挑み、生産性の向上を実現します。
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -396,7 +396,7 @@ function App() {
                 革新システム
               </h3>
               <p className="text-gray-400">
-                伝統産業に革新を。共に創る未来の価値。
+                伝統産業に革新を。未来の価値を共に創る
               </p>
             </div>
             <div>
