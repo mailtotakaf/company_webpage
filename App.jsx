@@ -110,7 +110,7 @@ function App() {
             transition={{ duration: 1 }}
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-              斜陽産業に革新を。<br />
+              伝統産業に革新を。<br />
               <span style={{ color: 'var(--brand-orange)' }}>共に創る未来の価値。</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
@@ -313,7 +313,7 @@ function App() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
-                    斜陽産業に革新的なシステム開発と知財を提供し、データに基づいた効率化と持続可能な成長を通じて、
+                    伝統産業に革新的なシステム開発と知財を提供し、データに基づいた効率化と持続可能な成長を通じて、
                     社会全体の生産性向上と未来の価値創造に貢献する。
                   </p>
                 </CardContent>
@@ -396,7 +396,7 @@ function App() {
                 革新システム
               </h3>
               <p className="text-gray-400">
-                斜陽産業に革新を。共に創る未来の価値。
+                伝統産業に革新を。共に創る未来の価値。
               </p>
             </div>
             <div>
