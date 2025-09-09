@@ -330,7 +330,7 @@ function App() {
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
                     AI・画像処理・IoTの最先端技術と「共に創る」現場主義を融合させ、
-                    参入者の少ないニッチな市場で圧倒的な成功を収めるリーディングカンパニーとなる。
+                    限られた分野に特化し、他にはない独自のサービスを通じて、お客様が競争で一歩先を行けるよう支援します。
                   </p>
                 </CardContent>
               </Card>
