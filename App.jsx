@@ -347,9 +347,9 @@ function App() {
                   <div className="grid md:grid-cols-2 gap-6">
                     {[
                       { title: "共創", description: "顧客と共に課題を深く理解し、共に解決策を創造する" },
-                      { title: "革新", description: "既存の枠にとらわれず、常に新しい技術とアイデアで社会に価値を提供" },
-                      { title: "現場主義", description: "データだけでなく、現場の生の声と視点を重視し、実践的なソリューションを追求" },
-                      { title: "持続可能性", description: "短期的な成果だけでなく、長期的な視点で持続可能な仕組みと成長を追求" }
+                      { title: "革新", description: "既存の枠にとらわれず、常に新しい技術とアイデアで社会に価値を提供する" },
+                      { title: "現場主義", description: "データだけでなく、現場の生の声と視点を重視し、実践的なソリューションを追求する" },
+                      { title: "持続可能性", description: "短期的な成果だけでなく、長期的な視点で持続可能な仕組みと成長を追求する" }
                     ].map((value, index) => (
                       <div key={index} className="space-y-2">
                         <h4 className="font-semibold text-lg" style={{ color: 'var(--brand-orange)' }}>
