@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Badge } from '@/components/ui/badge.jsx'
 import { Menu, X, ArrowRight, Mail, Phone, MapPin } from 'lucide-react'
 import { motion } from 'framer-motion'
+import ContactForm from './src/components/ContactForm.jsx'
 import './App.css'
 
 // Import images
@@ -12,6 +13,7 @@ import heroImage from './src/assets/hero_main.png'
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [scrollY, setScrollY] = useState(0)
+  const [showContactForm, setShowContactForm] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY)
@@ -55,6 +57,7 @@ function App() {
 
             <div className="hidden md:flex items-center space-x-4">
               <Button 
+                onClick={() => setShowContactForm(true)}
                 className="text-white hover:opacity-90 transition-opacity"
                 style={{ backgroundColor: 'var(--brand-orange)' }}
               >
@@ -80,6 +83,7 @@ function App() {
                 <a href="#business" className="text-gray-700 hover:text-blue-600">事業領域</a>
                 <a href="#about" className="text-gray-700 hover:text-blue-600">会社概要</a>
                 <Button 
+                  onClick={() => setShowContactForm(true)}
                   className="w-full text-white"
                   style={{ backgroundColor: 'var(--brand-orange)' }}
                 >
@@ -130,6 +134,7 @@ function App() {
                 サービスを見る <ArrowRight className="ml-2" size={20} />
               </Button>
               <Button 
+                onClick={() => setShowContactForm(true)}
                 size="lg" 
                 variant="outline" 
                 className="text-white border-white hover:bg-white hover:text-gray-900 text-lg px-8 py-4"
@@ -377,6 +382,7 @@ function App() {
               お客様の課題をお聞かせください。最適なソリューションをご提案いたします。
             </p>
             <Button 
+              onClick={() => setShowContactForm(true)}
               size="lg" 
               className="text-blue-900 hover:opacity-90 transition-opacity text-lg px-8 py-4"
               style={{ backgroundColor: 'var(--brand-orange)' }}
@@ -439,6 +445,11 @@ function App() {
           </div>
         </div>
       </footer>
+
+      {/* Contact Form Modal */}
+      {showContactForm && (
+        <ContactForm onClose={() => setShowContactForm(false)} />
+      )}
     </div>
   )
 }
