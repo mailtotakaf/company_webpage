@@ -47,7 +47,7 @@ const ContactForm = ({ onClose }) => {
       onClick={onClose}
     >
       <Card 
-        className="w-full max-w-md"
+        className="w-full max-w-md bg-gray-200"
         onClick={(e) => e.stopPropagation()}
       >
         <CardHeader className="flex flex-row items-center justify-between">
@@ -58,7 +58,6 @@ const ContactForm = ({ onClose }) => {
             onClick={onClose}
             className="text-gray-500 hover:text-gray-700 text-xl font-bold"
           >
-            ×
           </button>
         </CardHeader>
         <CardContent>
@@ -71,7 +70,7 @@ const ContactForm = ({ onClose }) => {
                 value={formData.name}
                 onChange={handleChange}
                 required
-                className="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full p-3 bg-white border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-colors duration-200 placeholder-gray-500"
               />
             </div>
             <div>
@@ -82,7 +81,7 @@ const ContactForm = ({ onClose }) => {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                className="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full p-3 bg-white border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-colors duration-200 placeholder-gray-500"
               />
             </div>
             <div>
@@ -93,8 +92,12 @@ const ContactForm = ({ onClose }) => {
                 onChange={handleChange}
                 required
                 rows="4"
-                className="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 resize-vertical"
+                className="w-full p-3 bg-white border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-colors duration-200 placeholder-gray-500 resize-vertical"
               />
+            </div>
+            お問い合わせいただきありがとうございます。
+            <div className="text-sm text-gray-600 mb-4" style={{ fontSize: '80%' }}>
+              ※営業日中でのご返信対応となることをご了承ください。
             </div>
             <Button
               type="submit"

@@ -130,6 +130,11 @@ function App() {
                 size="lg" 
                 className="text-white text-lg px-8 py-4 hover:opacity-90 transition-opacity"
                 style={{ backgroundColor: 'var(--brand-orange)' }}
+                onClick={() => {
+                  document.getElementById('services').scrollIntoView({ 
+                    behavior: 'smooth' 
+                  })
+                }}
               >
                 サービスを見る <ArrowRight className="ml-2" size={20} />
               </Button>
