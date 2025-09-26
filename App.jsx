@@ -59,7 +59,7 @@ function App() {
               <Button 
                 onClick={() => setShowContactForm(true)}
                 className="text-white hover:opacity-90 transition-opacity"
-                style={{ backgroundColor: 'var(--brand-orange)' }}
+                style={{ backgroundColor: '#ff7f50' }}
               >
                 お問い合わせ
               </Button>
@@ -85,7 +85,7 @@ function App() {
                 <Button 
                   onClick={() => setShowContactForm(true)}
                   className="w-full text-white"
-                  style={{ backgroundColor: 'var(--brand-orange)' }}
+                  style={{ backgroundColor: '#ff7f50' }}
                 >
                   お問い合わせ
                 </Button>
@@ -115,7 +115,7 @@ function App() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
               伝統産業に革新を。<br />
-              <span style={{ color: 'var(--brand-orange)' }}>未来の価値を共に創る</span>
+              <span style={{ color: 'var(--brand-orange)' }}>共に未来の価値を創る</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
               問題とは、「あるべき姿」と「現状」とのギャップである。
@@ -129,7 +129,7 @@ function App() {
               <Button 
                 size="lg" 
                 className="text-white text-lg px-8 py-4 hover:opacity-90 transition-opacity"
-                style={{ backgroundColor: 'var(--brand-orange)' }}
+                style={{ backgroundColor: '#ff7f50' }}
                 onClick={() => {
                   document.getElementById('services').scrollIntoView({ 
                     behavior: 'smooth' 
@@ -272,7 +272,7 @@ function App() {
                   <div>
                     <Badge 
                       className="mb-4 text-white"
-                      style={{ backgroundColor: 'var(--brand-orange)' }}
+                      style={{ backgroundColor: '#ff7f50' }}
                     >
                       {area.subtitle}
                     </Badge>
@@ -362,7 +362,7 @@ function App() {
                       { title: "持続可能性", description: "短期的な成果だけでなく、長期的な視点で持続可能な仕組みと成長を追求する" }
                     ].map((value, index) => (
                       <div key={index} className="space-y-2">
-                        <h4 className="font-semibold text-lg" style={{ color: 'var(--brand-orange)' }}>
+                        <h4 className="font-semibold text-lg" style={{ color: '#ff7f50' }}>
                           {value.title}
                         </h4>
                         <p className="text-gray-600">{value.description}</p>
@@ -377,7 +377,7 @@ function App() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20" style={{ backgroundColor: 'var(--brand-blue)' }}>
+      <section className="py-20" style={{ backgroundColor: '#0b74af' }}>
         <div className="container mx-auto px-4 text-center">
           <motion.div {...fadeInUp}>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
@@ -390,7 +390,7 @@ function App() {
               onClick={() => setShowContactForm(true)}
               size="lg" 
               className="text-blue-900 hover:opacity-90 transition-opacity text-lg px-8 py-4"
-              style={{ backgroundColor: 'var(--brand-orange)' }}
+              style={{ backgroundColor: '#ff7f50' }}
             >
               お問い合わせはこちら <ArrowRight className="ml-2" size={20} />
             </Button>
@@ -403,11 +403,11 @@ function App() {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--brand-orange)' }}>
+              <h3 className="text-2xl font-bold mb-4" style={{ color: '#ff7f50' }}>
                 革新システム
               </h3>
               <p className="text-gray-400">
-                伝統産業に革新を。未来の価値を共に創る
+                伝統産業に革新を。共に未来の価値を創る
               </p>
             </div>
             <div>

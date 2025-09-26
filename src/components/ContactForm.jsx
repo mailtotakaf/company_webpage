@@ -95,8 +95,8 @@ const ContactForm = ({ onClose }) => {
                 className="w-full p-3 bg-white border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-colors duration-200 placeholder-gray-500 resize-vertical"
               />
             </div>
-            お問い合わせいただきありがとうございます。
-            <div className="text-sm text-gray-600 mb-4" style={{ fontSize: '80%' }}>
+            <div className="text-sm text-gray-600 mb-4 text-center" style={{ fontSize: '80%' }}>
+              お問い合わせいただきありがとうございます。<br/><br/>
               ※営業日中でのご返信対応となることをご了承ください。
             </div>
             <Button
