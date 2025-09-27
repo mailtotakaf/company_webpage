@@ -340,7 +340,7 @@ function App() {
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
                     AI・画像処理・IoTの技術と「共に創る」現場主義を融合させ、
-                    限られた分野に特化し、<br/>他にはない独自のサービスを通じて、お客様が競争で一歩先を行けるよう支援します。
+                    限られた分野に特化し、<br/>他にはない独自のサービスを通じて、常に一歩先にある未来の理想を追求します。
                   </p>
                 </CardContent>
               </Card>
@@ -381,7 +381,7 @@ function App() {
         <div className="container mx-auto px-4 text-center">
           <motion.div {...fadeInUp}>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              一緒に未来の理想を創造しませんか？
+              共に未来の理想を創造しませんか？
             </h2>
             <p className="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
               お客様の課題をお聞かせください。最適なソリューションをご提案いたします。
