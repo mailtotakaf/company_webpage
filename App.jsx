@@ -162,7 +162,7 @@ function App() {
               私たちの強み
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              最先端技術と現場主義を融合させ、お客様と共に理想を創造します
+              進歩が早い様々な技術と現場主義を融合させ、お客様と共に理想を創造します
             </p>
           </motion.div>
 
@@ -179,7 +179,7 @@ function App() {
                 description: "現場と共に創る革新。お客様の現場に深く入り込み、現場の声に真摯に耳を傾け、共に課題を発見し、共に解決策を創造するパートナーです。"
               },
               {
-                title: "最先端技術の活用",
+                title: "AI・画像処理・IoT技術の活用",
                 description: "AI・画像処理・IoTの総合力。人工知能、画像処理技術、IoTセンサーネットワークを組み合わせた総合的なソリューションを提供します。"
               },
               {
@@ -188,7 +188,7 @@ function App() {
               },
               {
                 title: "適切に知財を考慮",
-                description: "共共に創る開発の中で、適切な知財を尊重・考慮しながら、持続可能で安心できるソリューションを提供し、未来へ価値をつなげます。"
+                description: "共に創る開発の中で、適切な知財を尊重・考慮しながら、持続可能で安心できるソリューションを提供し、未来へ価値をつなげます。"
               }
             ].map((strength, index) => (
               <motion.div key={index} variants={fadeInUp}>
@@ -339,7 +339,7 @@ function App() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
-                    AI・画像処理・IoTの最先端技術と「共に創る」現場主義を融合させ、
+                    AI・画像処理・IoTの技術と「共に創る」現場主義を融合させ、
                     限られた分野に特化し、他にはない独自のサービスを通じて、お客様が競争で一歩先を行けるよう支援します。
                   </p>
                 </CardContent>
