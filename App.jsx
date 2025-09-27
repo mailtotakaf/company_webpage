@@ -114,7 +114,7 @@ function App() {
             transition={{ duration: 1 }}
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-              伝統産業に革新を。<br />
+              あるべき姿の追求。<br />
               <span style={{ color: 'var(--brand-orange)' }}>共に未来の価値を創る</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
@@ -407,7 +407,7 @@ function App() {
                 共創システム
               </h3>
               <p className="text-gray-400">
-                伝統産業に革新を。共に未来の価値を創る
+                あるべき姿の追求。共に未来の価値を創る
               </p>
             </div>
             <div>
