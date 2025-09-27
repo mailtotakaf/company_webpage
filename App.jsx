@@ -44,7 +44,7 @@ function App() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="text-2xl font-bold" style={{ color: 'var(--brand-blue)' }}>
-              革新システム
+              共創システム
             </div>
             
             {/* Desktop Navigation */}
@@ -231,7 +231,7 @@ function App() {
           <div className="space-y-20">
             {[
               {
-                title: "商店街の革新",
+                title: "商店街ソリューション",
                 subtitle: "伝統と革新の融合で地域商業を再生",
                 description: "日本全国の商店街が直面する高齢化、後継者不足、集客力低下といった課題に対し、最新のデジタル技術で解決策を提供します。AIを活用した顧客行動分析により、来店パターンや購買履歴を詳細に把握し、効果的な販促戦略を立案します。",
                 features: ["AIによる顧客行動分析", "画像処理による動線分析", "IoTセンサーによる人流可視化", "地域通貨のデジタル化", "VR/AR商店街体験"],
@@ -404,7 +404,7 @@ function App() {
           <div className="grid md:grid-cols-4 gap-8">
             <div>
               <h3 className="text-2xl font-bold mb-4" style={{ color: '#ff7f50' }}>
-                革新システム
+                共創システム
               </h3>
               <p className="text-gray-400">
                 伝統産業に革新を。共に未来の価値を創る
@@ -422,7 +422,7 @@ function App() {
             <div>
               <h4 className="font-semibold mb-4">事業領域</h4>
               <ul className="space-y-2 text-gray-400">
-                <li>商店街の革新</li>
+                <li>商店街ソリューション</li>
                 <li>製造業の効率化</li>
                 <li>地方再生の支援</li>
               </ul>
@@ -446,7 +446,7 @@ function App() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 革新システム. All rights reserved.</p>
+            <p>&copy; 2024 共創システム. All rights reserved.</p>
           </div>
         </div>
       </footer>
