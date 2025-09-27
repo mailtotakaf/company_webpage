@@ -115,13 +115,13 @@ function App() {
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
               あるべき姿の追求。<br />
-              <span style={{ color: 'var(--brand-orange)' }}>共に未来の価値を創る</span>
+              <span style={{ color: 'var(--brand-orange)' }}>共に未来の理想を創る</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200">
               問題とは、「あるべき姿」と「現状」とのギャップである。
             </p>
             <p className="text-lg mb-12 text-gray-300 max-w-3xl">
-              私たちは「共に創る」姿勢を大切にしています。現場の声に耳を傾け、一緒に考え、未来の価値を形にしていきます。
+              私たちは「共に創る」姿勢を大切にしています。現場の声に耳を傾け、一緒に考え、未来の理想を形にしていきます。
               AI・画像処理・IoTにより得られるリアルタイムな情報を活かし、データに基づいた分析と現場の視点を組み合わせることにより、
               無駄を省き、効率を高め、持続可能な仕組みを築き、課題解決に挑み、生産性の向上を実現します。
             </p>
@@ -162,7 +162,7 @@ function App() {
               私たちの強み
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              最先端技術と現場主義を融合させ、お客様と共に価値を創造します
+              最先端技術と現場主義を融合させ、お客様と共に理想を創造します
             </p>
           </motion.div>
 
@@ -324,7 +324,7 @@ function App() {
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
                     伝統産業に革新的なシステム開発と知財を提供し、データに基づいた効率化と持続可能な成長を通じて、
-                    社会全体の生産性向上と未来の価値創造に貢献する。
+                    社会全体の生産性向上と未来の理想創造に貢献する。
                   </p>
                 </CardContent>
               </Card>
@@ -357,7 +357,7 @@ function App() {
                   <div className="grid md:grid-cols-2 gap-6">
                     {[
                       { title: "共創", description: "顧客と共に課題を深く理解し、共に解決策を創造する" },
-                      { title: "革新", description: "既存の枠にとらわれず、常に新しい技術とアイデアで社会に価値を提供する" },
+                      { title: "革新", description: "既存の枠にとらわれず、常に新しい技術とアイデアで社会に理想を提供する" },
                       { title: "現場主義", description: "データだけでなく、現場の生の声と視点を重視し、実践的なソリューションを追求する" },
                       { title: "持続可能性", description: "短期的な成果だけでなく、長期的な視点で持続可能な仕組みと成長を追求する" }
                     ].map((value, index) => (
@@ -381,7 +381,7 @@ function App() {
         <div className="container mx-auto px-4 text-center">
           <motion.div {...fadeInUp}>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              一緒に未来の価値を創造しませんか？
+              一緒に未来の理想を創造しませんか？
             </h2>
             <p className="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
               お客様の課題をお聞かせください。最適なソリューションをご提案いたします。
@@ -407,7 +407,7 @@ function App() {
                 共創システム
               </h3>
               <p className="text-gray-400">
-                あるべき姿の追求。共に未来の価値を創る
+                あるべき姿の追求。共に未来の理想を創る
               </p>
             </div>
             <div>
