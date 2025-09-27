@@ -44,7 +44,7 @@ function App() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="text-2xl font-bold" style={{ color: 'var(--brand-blue)' }}>
-              共創システム
+              地域共創システムズ
             </div>
             
             {/* Desktop Navigation */}
@@ -224,7 +224,7 @@ function App() {
               価値を届ける3つの領域
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              商店街、製造業、地方再生の各分野で、最新技術による課題解決を実現します
+              商店街、製造/物流業、地方再生の各分野で、最新技術による課題解決を実現します
             </p>
           </motion.div>
 
@@ -404,7 +404,7 @@ function App() {
           <div className="grid md:grid-cols-4 gap-8">
             <div>
               <h3 className="text-2xl font-bold mb-4" style={{ color: '#ff7f50' }}>
-                共創システム
+                地域共創システムズ
               </h3>
               <p className="text-gray-400">
                 あるべき姿の追求。共に未来の理想を創る
@@ -446,7 +446,7 @@ function App() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 共創システム. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} 地域共創システムズ. All rights reserved.</p>
           </div>
         </div>
       </footer>
