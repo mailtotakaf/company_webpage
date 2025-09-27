@@ -323,8 +323,8 @@ function App() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
-                    伝統産業に革新的なシステム開発と知財を提供し、データに基づいた効率化と持続可能な成長を通じて、
-                    社会全体の生産性向上と未来の理想創造に貢献する。
+                    私たちは地域社会や産業が抱える課題に寄り添い、AI・IoTを活用した革新的なソリューションを提供することで、
+                    生産性向上と持続可能な未来の実現に貢献します。
                   </p>
                 </CardContent>
               </Card>
