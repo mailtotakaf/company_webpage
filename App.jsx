@@ -423,7 +423,7 @@ function App() {
               <h4 className="font-semibold mb-4">事業領域</h4>
               <ul className="space-y-2 text-gray-400">
                 <li>商店街ソリューション</li>
-                <li>製造業の効率化</li>
+                <li>製造/物流業の効率化</li>
                 <li>地方再生の支援</li>
               </ul>
             </div>
