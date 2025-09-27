@@ -323,7 +323,7 @@ function App() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-lg text-gray-700 leading-relaxed text-center">
-                    私たちは地域社会や産業が抱える課題に寄り添い、AI・IoTを活用した革新的なソリューションを提供することで、
+                    私たちは地域社会や産業が抱える課題に寄り添い、AI・IoTを活用した革新的な<br/>ソリューションを提供することで、
                     生産性向上と持続可能な未来の実現に貢献します。
                   </p>
                 </CardContent>
